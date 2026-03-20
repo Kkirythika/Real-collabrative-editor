@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+ Real-Time Collaborative Editor:
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+  A web-based application that allows multiple users to edit a document simultaneously in real-time.
 
-## Available Scripts
+ Overview:
 
-In the project directory, you can run:
+This project demonstrates how real-time collaboration works using WebSocket technology. When one user types, the changes are instantly reflected to all connected users.
 
-### `npm start`
+ Key Features:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+✔️ Real-time text editing
+✔️ Multi-user collaboration
+✔️ Instant synchronization
+✔️ Simple and responsive UI
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+ Tech Stack:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Layer     | Technology           |
+| --------- | -------------------- |
+| Frontend  | React.js ⚛️          |
+| Backend   | Node.js + Express 🚀 |
+| Real-time | Socket.IO 🔌         |
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+ Architecture:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```id="arch1"
+User A  →  
+          Server (Socket.IO) → Broadcast → User B  
+User B  →
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+ Installation Guide:
 
-### `npm run eject`
+Step 1: Clone Project
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```id="clone1"
+git clone <https://github.com/Kkirythika/Real-collabrative-editor.git>
+cd project-folder
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Step 2: Start Backend
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```id="backend1"
+cd server
+npm install
+node server.js
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Step 3: Start Frontend
 
-## Learn More
+```id="frontend1"
+cd client
+npm install
+npm start
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+ How It Works:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Open the application in browser 🌐
+2. Open multiple tabs
+3. Start typing 
+4. Watch real-time updates 
 
-### Code Splitting
+ Output Preview:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+*Live editing across multiple users
+*Instant synchronization
 
-### Analyzing the Bundle Size
+Important Notes:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+* Backend should run on **port 5000**
+* Ensure both frontend & backend are running
 
-### Making a Progressive Web App
+Concept Used:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* WebSocket Communication
+* Event-based messaging
+* Client-server architecture
 
-### Advanced Configuration
+Conclusion:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+This project successfully demonstrates real-time collaboration using Socket.IO. It ensures seamless communication between users and provides a smooth editing experience.
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
